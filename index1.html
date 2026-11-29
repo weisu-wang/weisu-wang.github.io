@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic homepage of Weisu Wang, research-track master's student at Peking University People's Hospital, focusing on endometrial cancer and fertility-sparing treatment.">
+  <title>Weisu Wang | Academic Homepage</title>
+  <style>
+    :root {
+      --navy: #203b5d;
+      --blue: #55799f;
+      --text: #34465b;
+      --muted: #718096;
+      --light: #f5f8fc;
+      --line: #e5eaf0;
+      --white: #ffffff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+        Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text); background: var(--white); line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1050px, 90%); margin: auto; }
+    header {
+      background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 10;
+    }
+    nav {
+      min-height: 72px; display: flex; justify-content: space-between;
+      align-items: center; gap: 20px;
+    }
+    .logo { color: var(--navy); font-size: 20px; font-weight: 700; letter-spacing: .5px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 22px; font-size: 13px; color: var(--muted); }
+    .nav-links a:hover, a.text-link:hover { color: var(--blue); }
+    .hero { background: var(--light); padding: 82px 0; }
+    .hero-content { display: flex; align-items: center; justify-content: space-between; gap: 55px; }
+    .eyebrow { color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: 2px; margin-bottom: 14px; }
+    h1 { color: var(--navy); font-size: clamp(40px, 6vw, 60px); line-height: 1.2; margin-bottom: 7px; }
+    .chinese-name { color: var(--blue); font-size: 21px; margin-bottom: 17px; }
+    .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 5px; }
+    .research-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+    .research-tag { display: inline-block; background: #e6edf5; color: var(--navy); padding: 7px 13px; border-radius: 5px; font-size: 12px; }
+    .profile-photo {
+      width: 190px; height: 190px; border-radius: 50%; object-fit: cover;
+      border: 6px solid white; box-shadow: 0 8px 30px rgba(32,59,93,.10); flex-shrink: 0;
+    }
+    section { padding: 62px 0; scroll-margin-top: 75px; }
+    section:nth-of-type(even) { background: #fafbfd; }
+    .section-number { color: var(--blue); font-size: 12px; letter-spacing: 2px; font-weight: 700; }
+    .section-title { color: var(--navy); font-size: 25px; margin: 4px 0 8px; }
+    .section-line { width: 42px; height: 3px; background: var(--blue); margin: 15px 0 27px; }
+    .about-text { max-width: 850px; font-size: 15px; }
+    .chinese-text { color: var(--muted); font-size: 14px; margin-top: 16px; }
+    .research-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .research-card, .content-card {
+      padding: 22px; background: var(--light); border: 1px solid var(--line); border-radius: 8px;
+    }
+    .research-card h3, .content-card h3 { color: var(--navy); font-size: 16px; margin-bottom: 7px; }
+    .research-card p, .content-card p, .content-card li { color: var(--muted); font-size: 13px; }
+    .timeline { border-left: 2px solid var(--line); padding-left: 24px; margin-left: 5px; }
+    .timeline-item { position: relative; padding-bottom: 22px; }
+    .timeline-item::before {
+      content: ""; position: absolute; left: -31px; top: 9px; width: 10px; height: 10px;
+      background: var(--blue); border-radius: 50%;
+    }
+    .timeline-item h3 { color: var(--navy); font-size: 16px; }
+    .timeline-item p { color: var(--muted); font-size: 14px; }
+    .content-list { padding-left: 19px; margin-top: 8px; }
+    .manuscript-title { color: var(--text); font-size: 14px; line-height: 1.8; }
+    .status { display: inline-block; color: #47698d; background: #e6edf5; border-radius: 4px; padding: 4px 10px; font-size: 12px; margin-top: 12px; }
+    .skill-label { color: var(--navy); font-weight: 600; font-size: 14px; margin: 13px 0 4px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .contact-links a { border: 1px solid var(--line); border-radius: 5px; padding: 8px 14px; color: var(--navy); font-size: 13px; }
+    .contact-links a:hover { background: var(--light); }
+    footer { background: var(--navy); color: #dce5ef; text-align: center; padding: 23px 15px; font-size: 12px; }
+    @media (max-width: 650px) {
+      nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      .nav-links { gap: 12px; font-size: 12px; }
+      .hero { padding: 50px 0; }
+      .hero-content { flex-direction: column-reverse; align-items: flex-start; gap: 23px; }
+      .profile-photo { width: 130px; height: 130px; }
+      .research-grid { grid-template-columns: 1fr; }
+      section { padding: 46px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">WEISU WANG</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#publications">Manuscripts</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="container hero-content">
+      <div>
+        <div class="eyebrow">ACADEMIC RESEARCH PROFILE</div>
+        <h1>Weisu Wang</h1>
+        <div class="chinese-name">王薇苏</div>
+        <p class="subtitle">Research-track Master's Student · 2026–Present</p>
+        <p class="subtitle">Peking University People's Hospital</p>
+        <p class="subtitle">Peking University Health Science Center</p>
+        <div class="research-tags">
+          <span class="research-tag">Endometrial Cancer</span>
+          <span class="research-tag">Fertility-sparing Treatment</span>
+          <span class="research-tag">Progestin Therapy</span>
+        </div>
+      </div>
+      <img class="profile-photo" src="https://github.com/weisu-wang.png" alt="Portrait of Weisu Wang">
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-number">01 / INTRODUCTION</div>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+      <div class="about-text">
+        <p>Hello! I am Weisu Wang, a first-year research-track master's student at Peking University People's Hospital, Peking University Health Science Center. My research focuses on endometrial cancer, with particular interests in fertility-sparing treatment, progestin therapy, and the tumor microenvironment.</p>
+        <p style="margin-top:14px">I am supervised by <strong>Yiqin Wang</strong> and affiliated with <strong>Professor Jianliu Wang's Research Group</strong>.</p>
+        <p class="chinese-text">你好，我是王薇苏，目前就读于北京大学医学部、北京大学人民医院，科研型硕士研究生一年级。我的研究方向为子宫内膜癌，重点关注保育治疗、孕激素治疗及肿瘤微环境。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+      <div class="section-number">02 / ACADEMIC INTERESTS</div>
+      <h2 class="section-title">Research Interests</h2>
+      <div class="section-line"></div>
+      <div class="research-grid">
+        <div class="research-card"><h3>Endometrial Cancer</h3><p>Understanding the biological characteristics, development, and therapeutic response of endometrial cancer.</p></div>
+        <div class="research-card"><h3>Fertility-sparing Treatment</h3><p>Exploring fertility-preserving strategies for patients with early-stage endometrial cancer.</p></div>
+        <div class="research-card"><h3>Progestin Therapy</h3><p>Investigating therapeutic response and potential approaches to improve progestin sensitivity.</p></div>
+        <div class="research-card"><h3>Tumor Microenvironment</h3><p>Studying the role of the tumor microenvironment in tumor biology and treatment response.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-number">03 / ONGOING RESEARCH</div>
+      <h2 class="section-title">Research Projects</h2>
+      <div class="section-line"></div>
+      <div class="content-card">
+        <h3>rhCOL III-mediated Sensitization to Progestin Therapy</h3>
+        <p>Participating in research investigating the potential role of recombinant human collagen III (rhCOL III) in enhancing progestin therapeutic response, with related work involving the tumor microenvironment.</p>
+        <span class="status">Ongoing Research</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <div class="section-number">04 / ACADEMIC BACKGROUND</div>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Peking University Health Science Center</h3>
+          <p>Peking University People's Hospital</p>
+          <p>Research-track Master's Student · 2026–Present</p>
+          <p>Supervisor: Yiqin Wang</p>
+          <p>Research Group: Professor Jianliu Wang's Research Group</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Shandong Medical and Pharmaceutical University</h3>
+          <p>Bachelor of Medicine · Clinical Medicine · Graduated in 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="container">
+      <div class="section-number">05 / MANUSCRIPTS</div>
+      <h2 class="section-title">Manuscripts in Preparation</h2>
+      <div class="section-line"></div>
+      <div class="content-card">
+        <p class="manuscript-title"><strong>Comparison of oral progestin with versus without levonorgestrel-releasing intrauterine system for fertility-sparing treatment in patients with grade 2 early-stage endometrioid endometrial cancer: a prospective, open-label, randomized phase II trial.</strong></p>
+        <p style="margin-top:10px">ClinicalTrials.gov Identifier: <a class="text-link" href="https://clinicaltrials.gov/study/NCT06468215" target="_blank" rel="noopener noreferrer">NCT06468215</a></p>
+        <span class="status">Manuscript in Preparation</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-number">06 / TECHNICAL PROFILE</div>
+      <h2 class="section-title">Research Skills</h2>
+      <div class="section-line"></div>
+      <div class="content-card">
+        <div class="skill-label">Experimental Techniques</div>
+        <p>Cell Culture · Western Blotting (WB) · PCR · Immunofluorescence (IF) · Animal Experiments</p>
+        <div class="skill-label">Data Analysis & Programming</div>
+        <p>R · Python · SPSS <span style="color:var(--muted)">(Currently Learning)</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="honors">
+    <div class="container">
+      <div class="section-number">07 / HONORS & AWARDS</div>
+      <h2 class="section-title">Honors & Awards</h2>
+      <div class="section-line"></div>
+      <div class="content-card">
+        <ul class="content-list">
+          <li>Outstanding Graduate, 2026</li>
+          <li>University-level Scholarships for four consecutive academic years</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-number">08 / GET IN TOUCH</div>
+      <h2 class="section-title">Contact</h2>
+      <div class="section-line"></div>
+      <p>Thank you for visiting my academic homepage. I welcome academic communication and collaboration.</p>
+      <div class="contact-links">
+        <a href="mailto:wangweisu26@stu.pku.edu.cn">Email</a>
+        <a href="https://github.com/weisu-wang" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="chinese-text">Academic Email: wangweisu26@stu.pku.edu.cn</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Weisu Wang · Academic Homepage<br>
+  Peking University People's Hospital
+</footer>
+</body>
+</html>
